@@ -1,0 +1,50 @@
+Midnight Harbor;The Lanterns;Rock;48211903;245
+Paper Satellites;Nova Reed;Pop;91550218;198
+Kylmä aamu;Pohjoistuuli;Pop;12904331;212
+Rusted Engines;Iron Valley;Metal;7340129;331
+Slow River;Mira Hale;Jazz;2109876;402
+Neon Garden;The Lanterns;Rock;30118544;227
+Lumen;Nova Reed;Pop;66002817;184
+Thunder Coast;Iron Valley;Metal;9921045;289
+Glass Horizon;Pulse Theory;Electronic;35662190;276
+Velvet Static;Pulse Theory;Electronic;21877402;312
+Concrete Poems;MC Vantage;Hip hop;54320987;203
+Block by Block;MC Vantage;Hip hop;38766120;221
+Revontulet;Pohjoistuuli;Pop;18450773;236
+Blue Hour Waltz;Mira Hale;Jazz;3456120;355
+Copper Moon;The Lanterns;Rock;25609834;262
+Ashes of Winter;Black Fjord;Metal;11203456;378
+Fragments;Nova Reed;Pop;43890215;191
+Late Train Home;Oskar Lind Trio;Jazz;1877340;421
+Signal Lost;Pulse Theory;Electronic;27310984;298
+Street Lights Talk;Lil Echo;Hip hop;61205338;176
+Wildfire Sunday;Ruby Lane;Pop;72540119;205
+Iron Hearts;Iron Valley;Metal;5603218;304
+Hiljainen satama;Aino Keto;Pop;8730442;248
+Electric Bloom;Pulse Theory;Electronic;44017625;267
+Desert Highway;The Lanterns;Rock;19982310;301
+Smoke and Brass;Oskar Lind Trio;Jazz;1290453;387
+Fallen Kingdom;Black Fjord;Metal;8840127;412
+Gold Chains Rust;Lil Echo;Hip hop;29114502;189
+Sugar Rain;Ruby Lane;Pop;58203316;182
+Overdrive;Neon Pilots;Electronic;33590871;241
+Hollow Bones;Static Wolves;Rock;14520389;233
+Moonlit Scales;Mira Hale;Jazz;2768015;369
+Northern Code;MC Vantage;Hip hop;22987004;214
+Paperikuu;Aino Keto;Pop;6120558;226
+Storm Bringer;Black Fjord;Metal;13077642;356
+Afterglow Drive;Neon Pilots;Electronic;40128833;258
+Broken Compass;Static Wolves;Rock;9875120;276
+Heartbeat Avenue;Ruby Lane;Pop;80431227;194
+Cold Coffee Blues;Oskar Lind Trio;Jazz;980344;448
+Skyline Freestyle;Lil Echo;Hip hop;45678901;201
+Under the Ice;Black Fjord;Metal;6544310;395
+Crystal Run;Neon Pilots;Electronic;17306452;284
+Last Exit Radio;Static Wolves;Rock;21340765;219
+Kesäyön valot;Pohjoistuuli;Pop;15228904;231
+Saxophone Rain;Mira Hale;Jazz;4021876;338
+Steel Horizon;Iron Valley;Metal;4987210;318
+Pixel Hearts;Neon Pilots;Electronic;26709348;222
+Velvet Crown;Lil Echo;Hip hop;37450129;196
+Open Roads;The Lanterns;Rock;32876501;254
+Tähtipöly;Aino Keto;Pop;10340227;203
